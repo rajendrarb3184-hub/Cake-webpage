@@ -37,8 +37,9 @@ div img{
     mix-blend-mode: multiply;
     background: transparent;
     transform: scaleX(-1);
-    margin-left: 60%;
+    margin-left: 50%;
     opacity: 0.2;
+    
 }
 body {
  background: linear-gradient(135deg, #FFF8E7, #FFD6D6);
@@ -100,7 +101,7 @@ button {
     width: 300px;
     margin-top: 50px;
     opacity: 100;
-    margin-left: 100px;
+    margin-left: 60px;
 }
 .cake {
     background: linear-gradient(135deg, #FFF8E7, #FFD6D6);
@@ -116,9 +117,9 @@ button {
     color: rgb(220, 70, 70);
 }
 .price {
-    height: 40px;
-    width: 100px;
-    margin-left: 250px;
+    height: 30px;
+    width: 80px;
+    margin-left: 227px;
     border-radius: 15px;
     font-size: 20px;
     font-weight: bold;
@@ -158,7 +159,7 @@ button {
     mix-blend-mode: multiply;
     background: transparent;
     transform: scaleX(-1);
-    margin-left: 30%;
+    margin-left: 15%;
     opacity: 0.1;
     height: 600px;
     width: 700px;
@@ -167,7 +168,7 @@ button {
 
 .heading {
      margin-top: -560px;
-    margin-right: 300px;
+    margin-right: 100px;
     text-align: end;
     font-size: 60px;
      text-shadow: 2px 2px 7px gray; 
@@ -182,7 +183,7 @@ button {
 .love pre {
     font-size: 20px;
     margin-top: 200px;
-    margin-left: 600px;
+    margin-left: 400px;
     text-shadow: 2px 2px 5px gray;
     font-weight: bold;
     color: rgb(220, 70, 70);
